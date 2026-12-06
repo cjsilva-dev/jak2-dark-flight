@@ -1,0 +1,256 @@
+{
+ "_about": "The mod's footprint on upstream OpenGOAL, checked by .github/scripts/mod-checks/stock_file_budget.py. base = the OG-Mod-Base commit this mod started from; merges whose subject matches upstream_merge_subjects bring in upstream (their second parent). mod_owned = files only this mod has (any size, glob patterns). stock = upstream files the mod edits, with the most lines it may add and remove. generated = files that must equal their generator's output (map_regenerates.py).",
+ "base": "9b712de7c230087a8867120e21d162cf8f4c8ef1",
+ "upstream_merge_subjects": "^Merge (OpenGOAL v|OG-Mod-Base main)",
+ "mod_owned": [
+  ".github/ISSUE_TEMPLATE/bug-report.yml",
+  ".github/ISSUE_TEMPLATE/config.yml",
+  ".github/debug-allowlist.txt",
+  ".github/mod-footprint.json",
+  ".github/scripts/mod-checks/*",
+  ".github/shared.sha256",
+  ".github/workflows/dev-linux-build.yml",
+  ".github/workflows/mod-checks.yml",
+  "README.opengoal.md",
+  "goal_src/jak2/engine/target/dark-flight.gc",
+  "goal_src/jak2/engine/target/flight-core.gc",
+  "goal_src/jak2/engine/target/flight-map.gc",
+  "goal_src/jak2/engine/target/flight-stream-h.gc",
+  "goal_src/jak2/engine/target/flight-stream.gc",
+  "tools/flight-map/README.md",
+  "tools/flight-map/boot-debug.sh",
+  "tools/flight-map/fs-mapscan.gc",
+  "tools/flight-map/mapgen.py",
+  "tools/flight-map/mapscan.sh",
+  "tools/flight-map/scan-jak2.txt"
+ ],
+ "generated": {
+  "goal_src/jak2/engine/target/flight-map.gc": {
+   "src": "goal_src/jak2",
+   "inputs": [
+    "goal_src/jak2/engine/level/level-info.gc"
+   ],
+   "command": [
+    "python3",
+    "tools/flight-map/mapgen.py",
+    "jak2",
+    "tools/flight-map/scan-jak2.txt",
+    "{src}"
+   ]
+  }
+ },
+ "stock": {
+  ".github/ISSUE_TEMPLATE/jak3-bug-report.yml": {
+   "added": 0,
+   "removed": 75
+  },
+  "README.md": {
+   "added": 114,
+   "removed": 48
+  },
+  "custom_assets/jak2/levels/test-zone/test-zone.jsonc": {
+   "added": 1,
+   "removed": 1
+  },
+  "decompiler/level_extractor/extract_merc.cpp": {
+   "added": 7,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_bs-BA.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_ca-ES.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_cs-CZ.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_da-DK.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_de-DE.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_en-GB.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_en-US.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_es-ES.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_fi-FI.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_fr-FR.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_gl-ES.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_hr-HR.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_hu-HU.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_is-IS.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_it-IT.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_ja-JP.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_ko-KR.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_lt-LT.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_nl-NL.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_no-NO.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_pl-PL.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_pt-BR.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_pt-PT.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_ro-RO.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/assets/jak2/text/game_custom_text_sv-SE.json": {
+   "added": 1,
+   "removed": 0
+  },
+  "game/graphics/opengl_renderer/loader/Loader.cpp": {
+   "added": 42,
+   "removed": 3
+  },
+  "game/graphics/opengl_renderer/loader/LoaderStages.cpp": {
+   "added": 13,
+   "removed": 8
+  },
+  "game/graphics/opengl_renderer/loader/common.h": {
+   "added": 7,
+   "removed": 0
+  },
+  "game/graphics/pipelines/opengl.cpp": {
+   "added": 3,
+   "removed": 1
+  },
+  "game/overlord/common/sbank.cpp": {
+   "added": 17,
+   "removed": 4
+  },
+  "game/overlord/jak2/iso.cpp": {
+   "added": 6,
+   "removed": 0
+  },
+  "goal_src/jak2/dgos/game.gd": {
+   "added": 10,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/camera/cam-master.gc": {
+   "added": 6,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/camera/cam-update.gc": {
+   "added": 9,
+   "removed": 1
+  },
+  "goal_src/jak2/engine/game/game-info-h.gc": {
+   "added": 2,
+   "removed": 1
+  },
+  "goal_src/jak2/engine/game/main.gc": {
+   "added": 3,
+   "removed": 3
+  },
+  "goal_src/jak2/engine/game/task/task-control.gc": {
+   "added": 3,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/level/level-h.gc": {
+   "added": 33,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/level/level.gc": {
+   "added": 107,
+   "removed": 4
+  },
+  "goal_src/jak2/engine/level/region.gc": {
+   "added": 10,
+   "removed": 2
+  },
+  "goal_src/jak2/engine/load/load-state.gc": {
+   "added": 10,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/target/logic-target.gc": {
+   "added": 28,
+   "removed": 1
+  },
+  "goal_src/jak2/engine/target/target-darkjak.gc": {
+   "added": 30,
+   "removed": 4
+  },
+  "goal_src/jak2/engine/target/target-death.gc": {
+   "added": 1,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/target/target-h.gc": {
+   "added": 7,
+   "removed": 0
+  },
+  "goal_src/jak2/engine/target/target.gc": {
+   "added": 18,
+   "removed": 2
+  },
+  "goal_src/jak2/engine/ui/progress/progress-static.gc": {
+   "added": 18,
+   "removed": 2
+  },
+  "goal_src/jak2/engine/ui/text-id-h.gc": {
+   "added": 2,
+   "removed": 0
+  },
+  "goal_src/jak2/pc/progress/progress-draw-pc.gc": {
+   "added": 3,
+   "removed": 1
+  }
+ }
+}
