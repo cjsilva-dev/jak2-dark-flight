@@ -59,7 +59,7 @@ nothing is written while you play:
 
 ## Options for testing
 
-At the top of `goal_src/jak2/engine/target/target-darkjak.gc` (off by default):
+At the top of `goal_src/jak2/engine/target/dark-flight.gc` (off by default):
 
 - `*df-opt-all-dark-powers?*` — Dark Jak and all his powers from any save, plus every city security pass
   (so the force fields between districts open for a flying Jak)
@@ -70,8 +70,9 @@ Jak's abilities (a new game, a loaded save, a respawn, a level change).
 
 ## What this mod changes
 
-- `goal_src/jak2/engine/target/target-darkjak.gc` — the flight, glide, turbo, landing, wings and sounds
-- `goal_src/jak2/engine/target/{target,logic-target,target-h}.gc` — hooks the flight into Jak's air states
+- `goal_src/jak2/engine/target/dark-flight.gc` — the flight, glide, turbo, landing, wings and sounds
+- `goal_src/jak2/engine/target/{target,target-darkjak,logic-target,target-h}.gc` — hooks the flight into Jak's air states and Dark Jak's timer
+- `goal_src/jak2/dgos/game.gd` — adds the mod's files and the wing art to the game's build list
 - `goal_src/jak2/engine/game/task/task-control.gc` — calls the mod's save defaults where the game rebuilds what Jak has
 - `goal_src/jak2/engine/camera/cam-master.gc` — the camera tracks Jak's height while flying
 - `goal_src/jak2/engine/level/region.gc` — while flying in the city, district triggers are tested a little ahead of Jak (at most 30 m)

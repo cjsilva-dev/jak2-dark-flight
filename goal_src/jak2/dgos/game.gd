@@ -319,6 +319,7 @@
   "flight-stream.o"
   "flight-core.o"
   "target-darkjak.o"
+  "dark-flight.o"
   "target-death.o"
   "target-gun.o"
   "gun-util.o"

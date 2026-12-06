@@ -14,7 +14,7 @@
 ;; FLIGHT STREAMER: log. One line per level event, with the frame counter and a
 ;; millisecond clock, so a level load can be timed stage by stage from the game log.
 (define *fs-stream-log?* #f)
-;; While flying in the city the flight code owns the district wants (target-darkjak.gc). Every
+;; While flying in the city the flight code owns the district wants (flight-stream.gc). Every
 ;; want-levels call (the gate trigger regions) runs this hook afterwards, so the districts are
 ;; re-decided in the same frame instead of thrashing against the regions.
 (define *fs-want-levels-hook* (the-as (function none) #f))

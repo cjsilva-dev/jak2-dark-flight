@@ -2604,7 +2604,7 @@
   (none)
   )
 
-;; the airborne pose logic lives in target-darkjak.gc (dark-flight-pose) and is
+;; the airborne pose logic lives in dark-flight.gc (dark-flight-pose) and is
 ;; called by name, so it can be hot-reloaded -- states keep their own copy of target-post itself.
 (define-extern dark-flight-pose (function none :behavior target))
 

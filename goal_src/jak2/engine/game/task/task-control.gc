@@ -63,7 +63,7 @@
   (-> *game-info* sub-task-list arg0 name)
   )
 
-(define-extern df-game-defaults (function none)) ;; DARK FLIGHT (target-darkjak.gc)
+(define-extern df-game-defaults (function none)) ;; DARK FLIGHT (dark-flight.gc)
 
 (defun update-task-masks ((arg0 symbol))
   (if (= arg0 'none)
