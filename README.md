@@ -73,6 +73,7 @@ Jak's abilities (a new game, a loaded save, a respawn, a level change).
 - `goal_src/jak2/engine/target/dark-flight.gc` — the flight, glide, turbo, landing, wings and sounds
 - `goal_src/jak2/engine/target/{target,target-darkjak,logic-target,target-h}.gc` — hooks the flight into Jak's air states and Dark Jak's timer
 - `goal_src/jak2/dgos/game.gd` — adds the mod's files and the wing art to the game's build list
+- `goal_src/jak2/engine/target/target-death.gc` — a hit while flying is a flinch in the air
 - `goal_src/jak2/engine/game/task/task-control.gc` — calls the mod's save defaults where the game rebuilds what Jak has
 - `goal_src/jak2/engine/camera/cam-master.gc` — the camera tracks Jak's height while flying
 - `goal_src/jak2/engine/level/region.gc` — while flying in the city, district triggers are tested a little ahead of Jak (at most 30 m)
@@ -88,6 +89,9 @@ Jak's abilities (a new game, a loaded save, a respawn, a level change).
   `custom_assets/jak2/levels/test-zone/test-zone.jsonc` — keep both wing models loaded everywhere
 - `goal_src/jak2/engine/ui/progress/…`, `goal_src/jak2/engine/game/game-info-h.gc`,
   `goal_src/jak2/engine/ui/text-id-h.gc`, `game/assets/jak2/text/` — the Dark Angel Wings secret
+- `goal_src/jak2/pc/progress/progress-draw-pc.gc` — a secret that is already bought shows its name in the menu
+- `game/overlord/jak2/iso.cpp` — **engine change:** a fix to the game's file loader: a load command that was put back in
+  the queue no longer wakes the thread waiting for it early (faster loading while flying ran into this)
 - `game/overlord/common/sbank.cpp` — **engine change:** one extra sound bank slot. Stock *Jak II* can hold
   six sound banks and uses all of them, so there's no room for the wings' sounds; this adds a seventh.
 - `decompiler/level_extractor/extract_merc.cpp` — **build-tool change:** Metal Kor's wings are drawn like
@@ -107,6 +111,7 @@ it; install your favourite pack through the OpenGOAL launcher as usual.
 
 ## Credits
 
+- The code was written by Claude (Anthropic's AI model). cjsilva-dev designed and directed the mod and play-tested it.
 - Built on the [OG-Mod-Base](https://github.com/OpenGOAL-Mods/OG-Mod-Base) template and the
   [OpenGOAL](https://github.com/open-goal/jak-project) project.
 - *Jak II* © Naughty Dog / Sony Interactive Entertainment. This is a fan project.
