@@ -1081,7 +1081,7 @@ into 7 sections, which might explain the weird sizes in the center.
              (s5-4 (kmalloc (-> this heap) s3-1 (kmalloc-flags align-64 top) "dgo-level-buf-2"))
              )
         (fs-lvl-log "load-begin" (-> this name) #f #f)
-    (format 0 "-----------> begin load ~A [~S]~%" (-> this load-name) *temp-string*)
+        (format 0 "-----------> begin load ~A [~S]~%" (-> this load-name) *temp-string*)
         (set! (-> this load-buffer 0) (the-as uint s5-4))
         (set! (-> this load-buffer 1) (the-as uint s4-1))
         (set! (-> this load-buffer-size) (the-as uint s3-1))

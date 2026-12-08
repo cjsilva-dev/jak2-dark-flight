@@ -1,5 +1,7 @@
-# Known debug forms in the shipped game code, kept on purpose for now (no-debug-leftovers reports
-# them as WARN). One per line: <path>: <code without comments>. Remove a line once its code is gone.
+# Console lines kept on purpose in the shipped game code (no-debug-leftovers reports them as WARN):
+# messages for when something goes wrong (a rescue, a level that will not load, a model that does not
+# match) and lines that only print in a debug boot or behind a switch that is off. They go to the game
+# log, which the bug form asks for. One per line: <path>: <code without comments>.
 goal_src/jak2/engine/level/level-h.gc: (format 0 "LVL ~D ~D ~S ~A ~A ~A~%"
 goal_src/jak2/engine/level/level.gc: (format 0 "-----------> begin load ~A [~S]~%" (-> this load-name) *temp-string*)
 goal_src/jak2/engine/level/level.gc: (format 0 "LVL ~D ~D obj ~A ~g ~D~%"
